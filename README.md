@@ -12,7 +12,7 @@ Triplet: windows-x86
 
 ## License
 
-Copyright (c) UnnamedOrange. Licensed under the MIT License.
+Copyright (c) UnnamedOrange. Licensed under MITNC-1.0.
 
 See the [LICENSE](./LICENSE) file in the repository root for full license text.
 
